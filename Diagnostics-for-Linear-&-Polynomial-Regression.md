@@ -1,4 +1,4 @@
-<img align="middle" width="470" alt="demo two" src="https://github.com/SrimanPolusani/Polynomial_Regression_Diagnostics/blob/master/MSE.png?raw=true">
+<img align="middle" width="520" alt="demo two" src="https://github.com/SrimanPolusani/Polynomial_Regression_Diagnostics/blob/master/MSE.png?raw=true">
 
 # Description
 Diagnostics in machine learning refer to the evaluation, analysis, and understanding of the performance and behavior of a machine learning models. This project aims to find the best degree or exponent for the this regression algorithm. We create various models with degrees from 1 to 10 to determine the most suitable one.  The dataset is divided into three subsets: training data, cross-verification data, and testing data. Mean Squared Error (MSE) is used to evaluate the models, and the one with the lowest cross-verification and overall cost is selected for further testing with the test data. The results of the diagnostics is visualized using matplotlib with MSE on the y-axis and degrees on the x-axis.
