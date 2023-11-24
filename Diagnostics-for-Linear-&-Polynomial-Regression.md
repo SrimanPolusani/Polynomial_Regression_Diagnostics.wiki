@@ -2,8 +2,8 @@
 This project aims to find the best degree for the final machine learning model. We create various models with degrees from 1 to 10 to determine the most suitable one. The dataset is divided into three subsets: training data, cross-verification data, and testing data. Mean Squared Error (MSE) is used to evaluate the models, and the one with the lowest cross-verification and overall cost is selected for further testing with the test data. The results of the diagnostics is visualized using matplotlib with MSE on the y-axis and degrees on the x-axis.
 
 # Tools Used
-1. Frameworks & Modules: NumPy, Matplotlib and Scikit-learn
-2. Programming Language:
+* Frameworks & Modules: NumPy, Matplotlib and Scikit-learn
+* Programming Language:
 
 # Code
 1. main.py
