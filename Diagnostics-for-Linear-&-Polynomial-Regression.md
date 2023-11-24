@@ -3,7 +3,7 @@ This project aims to find the best degree for the final machine learning model. 
 
 # Tools Used
 * Frameworks & Modules: NumPy, Matplotlib and Scikit-learn
-* Programming Language:
+* Programming Language: Python 3
 
 # Code
 1. main.py
