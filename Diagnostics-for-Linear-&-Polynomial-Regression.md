@@ -1,7 +1,7 @@
 # Description
 
 # Tools Used
-1. Frameworks & Modules:
+1. Frameworks & Modules: NumPy, Matplotlib and Scikit-learn
 2. Programming Language:
 
 # Code
